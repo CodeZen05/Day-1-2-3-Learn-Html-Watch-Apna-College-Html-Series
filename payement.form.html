@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAYMENT FORM</title>
+</head>
+<body>
+    <a href="index.html" target="_blank">Payment</a>
+    <form action="">
+        <h2>Payment Form</h2>
+        <hr>
+        <img src="ss/paytm-logo-png_seeklogo-305549-removebg-preview.png" width="70">
+        <hr>
+        <p>Reqired fields </p>
+        <h4>First Name *</h4><input type="text" name="fname" required>
+        <br>
+        <hr>
+        <h4>Last Name <h5>(optional)</h4><input  type="text" name="lname" ></h5>
+        <br>
+        <hr>
+        <h4>Credit card Number *</h4>
+        <input type="number" required>
+        <h4>Card Expiration *</h4><input type="date"  id="expire" required>
+        <br>
+        <hr>
+        <h4>CVV *</h4><input type="password" id="cvv" required>
+        <br>
+        <hr>
+        <fieldset>
+            <legend>Gender</legend>
+        
+        <h4>Male <input type="radio" name="gender" id="male">Female <input type="radio" name="gender" id="female"></h4>
+        </fieldset>
+        <br>
+        <hr>
+        <fieldset>
+            <legend>Gateway</legend>
+           <h4>UPI <a href="upi.html" ><img src="ss/free-upi-logo-icon-svg-download-png-1747946.webp" width="15" alt=""> <input type="radio" name="payment" id="upi"></a></h4>
+           <h4>Credit Card <img src="ss/360_F_406753914_SFSBhjhp6kbHblNiUFZ1MXHcuEKe7e7P-removebg-preview.png" width="20"><input type="radio" name="payment" id="card">
+            <select name="card_type" id="card_type">
+                <option value="">--Select option--</option>
+                <option value="visa">Visa</option>
+                <option value="mastercard">Mastercard</option>
+                <option value="rupay">rupay</option>
+            </select>
+        </h4>
+           <h4>Cash <img src="ss/business-acounting-money-mobile-cash-logo-vector-31031543.avif" width="15" alt=""><input type="radio" name="payment" id="cash"></h4>
+           
+        </fieldset>
+        <br>
+        <hr>
+        <input type="submit" value="Pay Now">
+     
+      
+        
+      
+        
+    </form>
+</body>
+</html>
